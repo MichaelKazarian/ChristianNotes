@@ -459,8 +459,8 @@ Footnotes
 
 *** 24 неділя, про доньку Іаіра та кровоточиву.
 #+BEGIN_SRC
-#+END_SRC
 
+#+END_SRC
 [[https://www.facebook.com/share/v/14ufLtduWoo/][Не бійся, тільки віруй]].
 [[https://www.facebook.com/share/1AD74B8c4a/][Дедюхін]].
 
@@ -512,6 +512,7 @@ Footnotes
   21. Отак воно з тим, хто збирає для себе, замість багатіти у Бога.
 #+END_SRC
 [[https://www.youtube.com/watch?v=zojSSuqUk68][Мені нікого не потрібно?!]]
+[[https://youtu.be/Y0_AE5wVPTw?si=bLmGMo3GPUy42oe-][Гріх, у якому ніхто не сповідається]].
 [[https://www.youtube.com/watch?v=XqV7bzICLrE][Притча про безумного багача]].
 
 ** Свята
